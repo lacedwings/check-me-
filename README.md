@@ -3,4 +3,4 @@
 
 ㅤㅤㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤ
-[strawpage]((https://darkngel.straw.page/) ㅤㅤㅤㅤ
+[strawpage](https://darkngel.straw.page/) ㅤㅤㅤㅤ[ata](https://lacedbun.atabook.org)
